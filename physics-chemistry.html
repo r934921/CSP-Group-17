@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Physics and chemistry investigation of NaCl concentration and apparent contact angle across five plant species.">
+  <title>Physics &amp; Chemistry | CSP Group 17</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+</head>
+
+<body id="top">
+
+  <!-- TOP-RIGHT NAVIGATION -->
+  <header class="site-header">
+    <a class="site-logo" href="index.html">CSP GROUP 17</a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="physics-chemistry.html">Physics &amp; Chemistry</a>
+      <a href="biology.html">Biology</a>
+      <a href="gallery.html">Gallery</a>
+    </nav>
+  </header>
+
+  <section class="report-hero">
+    <p class="eyebrow">IB COLLABORATIVE SCIENCES PROJECT</p>
+    <h1>Leaf Surface Hydrophobicity:<br>A Physics and Chemistry Investigation</h1>
+    <p>The Effect of NaCl Concentration on Contact Angle Across Five Plant Species</p>
+    <span class="hero-meta">Physics, Chemistry and Data Analysis · 2026</span>
+  </section>
+
+  <main class="report-layout">
+    <aside class="report-toc">
+      <strong>CONTENTS</strong>
+      <a href="#introduction">1. Introduction</a>
+      <a href="#method">2. Experimental Method</a>
+      <a href="#physics-chemistry">3. Physics and Chemistry</a>
+      <a href="#results">4. Experimental Results</a>
+      <a href="#regression">5. Regression Analysis</a>
+      <a href="#wetting-models">6. Physical Models</a>
+      <a href="#evaluation">7. Evaluation</a>
+      <a href="#conclusion">8. Conclusion</a>
+      <a href="#references">9. References</a>
+    </aside>
+
+    <article class="report-body">
+
+      <!-- ======================================================
+           1. INTRODUCTION
+           ====================================================== -->
+      <section class="report-section" id="introduction">
+        <p class="section-kicker">01 · INTRODUCTION</p>
+        <h2>1 Introduction</h2>
+
+        <h3>Research Question</h3>
+        <p class="research-question">
+          How does NaCl concentration affect the apparent contact angle on
+          the upper and lower surfaces of five plant species?
+        </p>
+
+        <p>
+          Leaf surfaces are not smooth planes. Wettability describes how
+          readily a liquid spreads on a solid; a larger contact angle
+          indicates less spreading and greater relative hydrophobicity.
+          The same plant can exhibit different wetting behaviour on its
+          upper (adaxial) and lower (abaxial) surfaces.
+        </p>
+
+        <p>
+          Five plants were investigated: olive, mulberry, Southern Magnolia
+          (Magnolia in the project record), soapberry and camphor. Each
+          surface was tested at six NaCl concentrations (0%, 5%, 10%, 15%,
+          20% and 25% by mass), with distilled water as the 0% control.
+          Contact angles were estimated from side-view photographs.
+        </p>
+
+        <p>
+          Chemistry examines how dissolved ions affect liquid interfacial
+          properties. Physics relates these properties and the solid–liquid
+          interface to droplet geometry. The contact angle is the shared
+          measurement.
+        </p>
+
+        <p>
+          The analysis compares concentration responses in each
+          plant–surface group and tests whether concentration adds
+          explanatory power after accounting for group differences.
+        </p>
+      </section>
+
+
+      <!-- ======================================================
+           2. EXPERIMENTAL METHOD
+           ====================================================== -->
+      <section class="report-section" id="method">
+        <p class="section-kicker">02 · EXPERIMENTAL METHOD</p>
+        <h2>2 Experimental Method</h2>
+
+        <h3>2.1 Materials and Solutions</h3>
+        <p>Table 1 lists the five plants and the experimental conditions.</p>
+
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Plant</th>
+                <th>Record name</th>
+                <th>Surfaces</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Olive</th>
+                <td>Olive</td>
+                <td>Upper, lower</td>
+              </tr>
+              <tr>
+                <th>Mulberry</th>
+                <td>Mulberry</td>
+                <td>Upper, lower</td>
+              </tr>
+              <tr>
+                <th>Magnolia</th>
+                <td>Mag. / Southern Magnolia</td>
+                <td>Upper, lower</td>
+              </tr>
+              <tr>
+                <th>Soapberry</th>
+                <td>Soapberry</td>
+                <td>Upper, lower</td>
+              </tr>
+              <tr>
+                <th>Camphor</th>
+                <td>Camphor</td>
+                <td>Upper, lower</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="caption-text">Table 1. The five plants and the experimental conditions.</p>
+
+        <p>
+          The upper and lower surfaces of each species were measured as
+          separate groups, so the design contains 5 species × 6
+          concentrations × 2 surfaces = 60 possible combinations. The
+          solutions were NaCl at mass fractions of 0%, 5%, 10%, 15%, 20%
+          and 25%, where 0% is distilled water. Relatively flat areas away
+          from the main vein were chosen to reduce the effect of leaf
+          curvature on the droplet profile.
+        </p>
+
+        <h3>2.2 Experimental Procedure</h3>
+        <p>
+          Leaves were divided into upper and lower surfaces. NaCl solutions
+          were prepared at the six recorded mass fractions. A dropper was
+          used to place a droplet on a relatively flat area, and the droplet
+          was photographed immediately from the side to reduce changes from
+          evaporation and spreading. Height h and total base width L were
+          extracted from the photograph and the angle calculated using
+          Equation (2). The group and concentration were recorded with each
+          measurement.
+        </p>
+
+        <h3>2.3 Contact Angle Calculation</h3>
+        <div class="equation-card">
+          <p><strong>Equation (1)</strong></p>
+          <div class="equation">\(\theta_0 = \arctan\left[\frac{h}{L/2}\right]\)</div>
+          <p><strong>Equation (2)</strong></p>
+          <div class="equation">\(\theta = 2\arctan\left(\frac{2h}{L}\right)\)</div>
+        </div>
+
+        <p>
+          The droplet profile is approximated as a spherical cap, that is,
+          the part of a sphere cut off by a plane. The original geometric
+          relation is Equation (1). In this geometry the ratio of height
+          to base half-width equals (1 − cos θ)/sin θ, which is tan(θ/2),
+          so Equation (1) gives only half of the contact angle. The
+          expression used throughout this project is therefore Equation (2).
+        </p>
+
+        <p>
+          The factor of 2 follows directly from spherical-cap geometry.
+          Because h and L are measured in the same image, their ratio is
+          independent of image scale. The method estimates the apparent
+          contact angle from the droplet profile; departures from a
+          spherical cap are considered in Section 7.
+        </p>
+
+        <h3>2.4 Hydrophobicity Classification</h3>
+        <figure class="report-figure">
+          <img src="images/physics-chemistry/chem_2.png"
+            alt="Schematic profiles showing hydrophilic, hydrophobic and superhydrophobic contact angles">
+          <figcaption>
+            Figure 1. Surface wettability classified by contact angle
+            (schematic profiles, not to scale).
+          </figcaption>
+        </figure>
+
+        <p>
+          The estimated angles are classified as hydrophilic below 90°,
+          hydrophobic above 90°, and within the superhydrophobic contact-angle
+          range above 150° (Figure 1). The classifications refer to the
+          apparent angle; dynamic repellency was not measured.
+        </p>
+      </section>
+
+
+      <!-- ======================================================
+           3. PHYSICS AND CHEMISTRY
+           ====================================================== -->
+      <section class="report-section" id="physics-chemistry">
+        <p class="section-kicker">03 · SCIENTIFIC PRINCIPLES</p>
+        <h2>3 Physics and Chemistry</h2>
+
+        <h3>3.1 Surface Tension</h3>
+        <p>
+          Molecules inside a liquid are attracted fairly evenly in all
+          directions, but molecules at the surface have liquid on one side
+          and air on the other, so the attraction is unbalanced and they
+          carry extra potential energy. The system tends to reduce its
+          surface area to lower this energy, a property called surface
+          tension (γ, in N·m⁻¹). Surface tension pulls a droplet towards a
+          sphere, because a sphere has the smallest area for a given volume.
+        </p>
+        <p>
+          A droplet on a leaf cannot contract freely into a sphere: gravity
+          flattens it and adhesion to the leaf pulls it outwards, so the
+          final profile is set by a balance of several effects. If NaCl
+          solutions of different concentrations have different surface
+          tensions, their ability to keep a compact shape differs, and the
+          same leaf may show different profiles and angles. The leaf also
+          provides adhesion and pinning, however, so surface tension alone
+          cannot explain every difference.
+        </p>
+
+        <h3>3.2 Contact Angle and Young’s Equation</h3>
+        <div class="equation-card">
+          <div class="equation">\(\gamma_{SV} - \gamma_{SL} = \gamma_{LV}\cos\theta\)</div>
+          <span class="equation-label">Equation (3)</span>
+        </div>
+
+        <p>Table 2 lists the symbols in Young’s equation.</p>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Symbol</th>
+                <th>Meaning</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>γ<sub>SV</sub></th>
+                <td>Solid–vapour interfacial tension</td>
+              </tr>
+              <tr>
+                <th>γ<sub>SL</sub></th>
+                <td>Solid–liquid interfacial tension</td>
+              </tr>
+              <tr>
+                <th>γ<sub>LV</sub></th>
+                <td>Liquid–vapour surface tension</td>
+              </tr>
+              <tr>
+                <th>θ</th>
+                <td>Contact angle</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="caption-text">Table 2. Symbols in Young’s equation.</p>
+
+        <p>
+          Young’s equation relates the contact angle to the three interfacial
+          energies on an ideal, smooth, homogeneous and rigid surface, as in
+          Equation (3); the symbols are listed in Table 2.
+        </p>
+        <p>
+          Along the solid surface, the solid–vapour tension pulls the contact
+          line outwards while the solid–liquid tension pulls it inwards, and
+          the horizontal component of the liquid surface tension acts in the
+          opposite sense; the equation is the balance of the three. The
+          contact angle therefore depends on the solid–air, solid–liquid and
+          liquid–air interfaces together, not on the surface tension of the
+          liquid alone. A larger γ<sub>SV</sub> or a smaller γ<sub>SL</sub>
+          gives a larger cos θ and a smaller angle, so the surface is more
+          hydrophilic, and the reverse makes it more hydrophobic.
+        </p>
+        <p>
+          The same concentration can give different angles on different
+          samples because their solid–vapour and solid–liquid interfacial
+          tensions may differ. A changing angle on one surface across
+          concentrations may reflect changes in liquid–vapour tension,
+          solid–liquid tension, or both. These quantities were not measured
+          independently.
+        </p>
+
+        <h3>3.3 Chemistry of NaCl Solutions</h3>
+        <div class="equation-card">
+          <div class="equation">\(\mathrm{NaCl(s) \rightarrow Na^+(aq) + Cl^-(aq)}\)</div>
+          <span class="equation-label">Equation (4)</span>
+        </div>
+
+        <p>
+          NaCl is an ionic compound and dissociates into Na⁺ and Cl⁻ in
+          water (Equation 4). Water has a high relative permittivity, so
+          water molecules entering the lattice greatly weaken the
+          electrostatic attraction between ions and allow them to separate
+          as hydrated ions. The species that take part in interfacial
+          behaviour are therefore not NaCl molecules but Na⁺, Cl⁻ and the
+          water molecules around them.
+        </p>
+        <p>
+          Water molecules are polar: the electron distribution in the O–H
+          bond is uneven, so the oxygen end carries a partial negative charge
+          and the hydrogen end a partial positive charge. Na⁺ attracts the
+          negative oxygen end and Cl⁻ the positive hydrogen end, an
+          interaction called ion–dipole attraction, and the first layer of
+          water molecules next to an ion is fairly fixed in orientation,
+          forming a hydration shell. The shell lowers the effective
+          attraction between ions and changes the arrangement and hydrogen
+          bonding of water near the interface. As the concentration changes,
+          the number of ions per unit volume, the ion–water interactions and
+          the fraction of water free to hydrogen-bond all change, which may
+          in turn affect the composition and free energy of the
+          liquid–vapour interface.
+        </p>
+        <p>
+          Published research reports that NaCl solution surface tension
+          generally increases with concentration [2], while the equilibrium
+          contact angle response depends on the solid surface [1]. Through
+          Young’s equation, changes in liquid–vapour tension or solid–liquid
+          tension can both alter the angle. These interfacial quantities
+          were not independently measured in this project.
+        </p>
+      </section>
+
+
+      <!-- ======================================================
+           4. EXPERIMENTAL RESULTS
+           ====================================================== -->
+      <section class="report-section" id="results">
+        <p class="section-kicker">04 · EXPERIMENTAL RESULTS</p>
+        <h2>4 Experimental Results</h2>
+
+        <h3>4.1 Overall Dataset</h3>
+        <p>Table 3 summarises the overall dataset.</p>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Item</th>
+                <th>Value</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Possible combinations</th>
+                <td>60 (5 species × 6 concentrations × 2 surfaces)</td>
+              </tr>
+              <tr>
+                <th>Valid measurements</th>
+                <td>45</td>
+              </tr>
+              <tr>
+                <th>Missing combinations</th>
+                <td>15</td>
+              </tr>
+              <tr>
+                <th>Species</th>
+                <td>5</td>
+              </tr>
+              <tr>
+                <th>NaCl concentrations</th>
+                <td>6 (0% = distilled water)</td>
+              </tr>
+              <tr>
+                <th>Surfaces</th>
+                <td>Upper and lower, for each species</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="caption-text">Table 3. Overall dataset.</p>
+
+        <p>
+          Of the 60 possible combinations, 45 valid measurements were
+          obtained and 15 combinations lack valid data: the olive lower
+          surface lacks 5%, 10% and 25%; both mulberry surfaces lack 15%;
+          both Magnolia surfaces lack 5% and 15%; both soapberry surfaces
+          lack 15% and 25%; both camphor surfaces lack 15%. Missing values
+          are kept empty throughout and were not imputed, interpolated or
+          replaced by an average (Table 3).
+        </p>
+        <p>
+          The species–surface composition differs across concentrations.
+          Therefore, the analysis compares measurements within each
+          plant–surface group rather than pooling all observations into an
+          overall concentration mean.
+        </p>
+
+        <h3>4.2 Hydrophobicity Classification Results</h3>
+        <p>Table 4 lists the six estimated contact angles above 90°.</p>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Plant</th>
+                <th>Surface</th>
+                <th>NaCl</th>
+                <th>Angle</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Mulberry</th>
+                <td>Lower</td>
+                <td>0%</td>
+                <td>112.44°</td>
+              </tr>
+              <tr>
+                <th>Mulberry</th>
+                <td>Lower</td>
+                <td>5%</td>
+                <td>99.80°</td>
+              </tr>
+              <tr>
+                <th>Mulberry</th>
+                <td>Lower</td>
+                <td>10%</td>
+                <td>117.26°</td>
+              </tr>
+              <tr>
+                <th>Mulberry</th>
+                <td>Lower</td>
+                <td>20%</td>
+                <td>101.60°</td>
+              </tr>
+              <tr>
+                <th>Magnolia</th>
+                <td>Lower</td>
+                <td>20%</td>
+                <td>100.24°</td>
+              </tr>
+              <tr>
+                <th>Camphor</th>
+                <td>Lower</td>
+                <td>5%</td>
+                <td>95.66°</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="caption-text">Table 4. The six estimated contact angles above 90°.</p>
+
+        <p>
+          Of the 45 estimated angles, 39 lie below 90° in the hydrophilic
+          range, 6 lie above 90° in the hydrophobic range, and none exceeds
+          150°, so no superhydrophobic result was observed (Table 4).
+        </p>
+        <p>
+          All six hydrophobic-range observations occur on lower surfaces:
+          four on mulberry, one on Magnolia and one on camphor. Every
+          upper-surface observation is below 90°. This establishes the
+          direction of the observed contrast without classifying a whole
+          species from a single reading.
+        </p>
+
+        <h3>4.3 Individual Plant Analysis</h3>
+        <p>
+          Each species is analysed separately below, with a data table and
+          a line chart for its two surfaces. A line connects only genuine
+          measurements within one group: where a concentration has no value
+          the line breaks, and no continuous trend is drawn across the gap.
+          No species is merged with another.
+        </p>
+
+        <!-- OLIVE -->
+        <div class="species-block">
+          <h4>4.3.1 Olive</h4>
+          <figure class="report-figure small-figure">
+            <img src="images/physics-chemistry/chem_3.png" alt="Water droplet on an olive leaf">
+            <figcaption>Photograph of a water droplet on an olive leaf, from the report.</figcaption>
+          </figure>
+
+          <p>Table 5. Estimated contact angles on olive surfaces.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>NaCl (%)</th>
+                  <th>Upper (°)</th>
+                  <th>Lower (°)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>0</th>
+                  <td>76.56</td>
+                  <td>68.54</td>
+                </tr>
+                <tr>
+                  <th>5</th>
+                  <td>55.62</td>
+                  <td>—</td>
+                </tr>
+                <tr>
+                  <th>10</th>
+                  <td>82.48</td>
+                  <td>—</td>
+                </tr>
+                <tr>
+                  <th>15</th>
+                  <td>69.48</td>
+                  <td>56.42</td>
+                </tr>
+                <tr>
+                  <th>20</th>
+                  <td>71.26</td>
+                  <td>63.80</td>
+                </tr>
+                <tr>
+                  <th>25</th>
+                  <td>84.78</td>
+                  <td>—</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <figure class="report-figure">
+            <img src="images/physics-chemistry/chem_4.png"
+              alt="Estimated contact angle on olive upper and lower surfaces versus NaCl concentration">
+            <figcaption>Figure 2. Estimated contact angle on olive upper and lower surfaces versus NaCl concentration
+              (line broken at missing concentrations).</figcaption>
+          </figure>
+
+          <p>
+            The upper surface has six angles from 55.62° to 84.78°, all
+            below 90°. The angle falls at 5%, rises at 10%, then fluctuates
+            to a maximum at 25%. The lower surface has three valid values
+            (68.54°, 56.42° and 63.80° at 0%, 15% and 20%), all in the
+            hydrophilic range. The measurements show fluctuation rather
+            than a monotonic trend.
+          </p>
+        </div>
+
+        <!-- MULBERRY -->
+        <div class="species-block">
+          <h4>4.3.2 Mulberry</h4>
+          <p>Table 6. Estimated contact angles on mulberry surfaces.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>NaCl (%)</th>
+                  <th>Upper (°)</th>
+                  <th>Lower (°)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>0</th>
+                  <td>59.38</td>
+                  <td>112.44</td>
+                </tr>
+                <tr>
+                  <th>5</th>
+                  <td>48.46</td>
+                  <td>99.80</td>
+                </tr>
+                <tr>
+                  <th>10</th>
+                  <td>66.64</td>
+                  <td>117.26</td>
+                </tr>
+                <tr>
+                  <th>15</th>
+                  <td>—</td>
+                  <td>—</td>
+                </tr>
+                <tr>
+                  <th>20</th>
+                  <td>63.32</td>
+                  <td>101.60</td>
+                </tr>
+                <tr>
+                  <th>25</th>
+                  <td>65.36</td>
+                  <td>78.50</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <figure class="report-figure">
+            <img src="images/physics-chemistry/chem_5.png"
+              alt="Estimated contact angle on mulberry upper and lower surfaces versus NaCl concentration">
+            <figcaption>Figure 3. Estimated contact angle on mulberry upper and lower surfaces versus NaCl concentration
+              (line broken at missing concentrations).</figcaption>
+          </figure>
+
+          <p>
+            The upper surface has five values between 48.46° and 66.64°,
+            all below 90°. Four lower-surface values exceed 90° (112.44°,
+            99.80°, 117.26° and 101.60° at 0%, 5%, 10% and 20%); the 25%
+            value falls to 78.50°. At 0% the lower and upper surfaces differ
+            by 53.06°, the largest matched single-concentration difference
+            in the dataset.
+          </p>
+        </div>
+
+        <!-- MAGNOLIA -->
+        <div class="species-block">
+          <h4>4.3.3 Magnolia</h4>
+          <p>Table 7. Estimated contact angles on Magnolia surfaces.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>NaCl (%)</th>
+                  <th>Upper (°)</th>
+                  <th>Lower (°)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>0</th>
+                  <td>41.22</td>
+                  <td>65.04</td>
+                </tr>
+                <tr>
+                  <th>5</th>
+                  <td>—</td>
+                  <td>—</td>
+                </tr>
+                <tr>
+                  <th>10</th>
+                  <td>64.86</td>
+                  <td>69.66</td>
+                </tr>
+                <tr>
+                  <th>15</th>
+                  <td>—</td>
+                  <td>—</td>
+                </tr>
+                <tr>
+                  <th>20</th>
+                  <td>39.58</td>
+                  <td>100.24</td>
+                </tr>
+                <tr>
+                  <th>25</th>
+                  <td>37.26</td>
+                  <td>75.02</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <figure class="report-figure">
+            <img src="images/physics-chemistry/chem_6.png"
+              alt="Estimated contact angle on Magnolia upper and lower surfaces versus NaCl concentration">
+            <figcaption>Figure 4. Estimated contact angle on Magnolia upper and lower surfaces versus NaCl concentration
+              (line broken at missing concentrations).</figcaption>
+          </figure>
+
+          <p>
+            All four upper-surface readings are below 90°: 41.22° at 0%,
+            a peak of 64.86° at 10%, followed by 39.58° at 20% and 37.26°
+            at 25%. The lower surface reaches 100.24° at 20%, its only
+            hydrophobic-range observation; the remaining values are 65.04°,
+            69.66° and 75.02°. The two surfaces peak at different measured
+            concentrations.
+          </p>
+        </div>
+
+        <!-- SOAPBERRY -->
+        <div class="species-block">
+          <h4>4.3.4 Soapberry</h4>
+
+          <figure class="report-figure small-figure">
+            <img src="images/physics-chemistry/chem_7.png" alt="Water droplet on a soapberry leaf">
+            <figcaption>Photograph of a water droplet on a soapberry leaf, from the report.</figcaption>
+          </figure>
+
+          <p>Table 8. Estimated contact angles on soapberry surfaces.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>NaCl (%)</th>
+                  <th>Upper (°)</th>
+                  <th>Lower (°)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>0</th>
+                  <td>57.62</td>
+                  <td>78.34</td>
+                </tr>
+                <tr>
+                  <th>5</th>
+                  <td>73.40</td>
+                  <td>78.24</td>
+                </tr>
+                <tr>
+                  <th>10</th>
+                  <td>72.74</td>
+                  <td>82.76</td>
+                </tr>
+                <tr>
+                  <th>15</th>
+                  <td>—</td>
+                  <td>—</td>
+                </tr>
+                <tr>
+                  <th>20</th>
+                  <td>62.32</td>
+                  <td>81.34</td>
+                </tr>
+                <tr>
+                  <th>25</th>
+                  <td>—</td>
+                  <td>—</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <figure class="report-figure">
+            <img src="images/physics-chemistry/chem_8.png"
+              alt="Estimated contact angle on soapberry upper and lower surfaces versus NaCl concentration">
+            <figcaption>Figure 5. Estimated contact angle on soapberry upper and lower surfaces versus NaCl
+              concentration (line broken at missing concentrations).</figcaption>
+          </figure>
+
+          <p>
+            The lower-surface readings range from 78.24° to 82.76°, a
+            spread of 4.52°, and remain below 90°. The upper surface rises
+            from 57.62° at 0% to 73.40° at 5%, is almost unchanged at 10%,
+            and falls to 62.32° at 20%. These are the observed trends within
+            the available concentrations.
+          </p>
+        </div>
+
+        <!-- CAMPHOR -->
+        <div class="species-block">
+          <h4>4.3.5 Camphor</h4>
+          <p>Table 9. Estimated contact angles on camphor surfaces.</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>NaCl (%)</th>
+                  <th>Upper (°)</th>
+                  <th>Lower (°)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>0</th>
+                  <td>39.44</td>
+                  <td>59.20</td>
+                </tr>
+                <tr>
+                  <th>5</th>
+                  <td>60.94</td>
+                  <td>95.66</td>
+                </tr>
+                <tr>
+                  <th>10</th>
+                  <td>55.42</td>
+                  <td>82.44</td>
+                </tr>
+                <tr>
+                  <th>15</th>
+                  <td>—</td>
+                  <td>—</td>
+                </tr>
+                <tr>
+                  <th>20</th>
+                  <td>63.10</td>
+                  <td>84.70</td>
+                </tr>
+                <tr>
+                  <th>25</th>
+                  <td>50.74</td>
+                  <td>76.44</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <figure class="report-figure">
+            <img src="images/physics-chemistry/chem_9.png"
+              alt="Estimated contact angle on camphor upper and lower surfaces versus NaCl concentration">
+            <figcaption>Figure 6. Estimated contact angle on camphor upper and lower surfaces versus NaCl concentration
+              (line broken at missing concentrations).</figcaption>
+          </figure>
+
+          <p>
+            The upper surface is 39.44° at 0%, rises to 60.94° at 5%,
+            falls slightly to 55.42° at 10%, rises to 63.10° at 20% and
+            falls to 50.74° at 25%. All values are below 90°, giving a
+            fluctuating rather than monotonic pattern. The lower surface
+            is 59.20° at 0% and reaches 95.66° at 5%, the only value above
+            90° in this group; 10% and 20% give 82.44° and 84.70°, and
+            25% falls to 76.44°. The largest upper–lower difference is
+            34.72° at 5%. Neither surface shows a continuous linear increase.
+          </p>
+        </div>
+
+        <p>
+          The five species exhibit different concentration responses:
+          some rise and fall, some fluctuate and some remain relatively
+          stable. A shared linear increase is not evident from the
+          individual plots. The next section evaluates whether concentration
+          explains additional variation after controlling for plant–surface
+          differences.
+        </p>
+      </section>
+
+
+      <!-- ======================================================
+           5. REGRESSION ANALYSIS
+           ====================================================== -->
+      <section class="report-section" id="regression">
+        <p class="section-kicker">05 · DATA ANALYSIS</p>
+        <h2>5 Regression Analysis</h2>
+
+        <h3>5.1 Model Setup</h3>
+        <p>
+          The three nested models use the same 45 observations and assign
+          separate intercepts to the ten plant–surface groups. M0:
+          θ = α<sub>g</sub> + ε; M1: θ = α<sub>g</sub> + bC + ε;
+          M2: θ = α<sub>g</sub> + bC + cC² + ε. The intercept α<sub>g</sub>
+          captures the estimated group level at 0% (the group mean in M0);
+          b and c describe the common concentration response. ε is the
+          residual. Comparing the models tests whether adding concentration
+          improves fit beyond the differences between groups.
+        </p>
+
+        <h3>5.2 Comparison of the Combined Models</h3>
+        <p>Table 10 compares the combined models.</p>
+
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>R²</th>
+                <th>Adjusted R²</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Baseline</th>
+                <td>0.7120</td>
+                <td>0.6380</td>
+              </tr>
+              <tr>
+                <th>Linear</th>
+                <td>0.7142</td>
+                <td>0.6301</td>
+              </tr>
+              <tr>
+                <th>Quadratic</th>
+                <td>0.7472</td>
+                <td>0.6629</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="caption-text">Table 10. Comparison of the combined models.</p>
+
+        <div class="equation-card">
+          <div class="equation">\(\hat{\theta} = \alpha_g + 1.423600C - 0.054748C^2\)</div>
+          <span class="equation-label">Equation (5)</span>
+        </div>
+
+        <p>
+          The baseline model gives R² = 0.7120, so group differences alone
+          explain about 71.20% of the variation, almost all of it from the
+          different intercepts. The linear model raises R² by only about
+          0.21 percentage points while adjusted R² falls from 0.6380 to
+          0.6301, so the shared linear term gives no meaningful improvement.
+          The quadratic model gives R² = 0.7472 and adjusted R² = 0.6629,
+          the best adjusted fit of the three, but the gain is only about
+          3.5 percentage points, far smaller than the contribution of
+          group differences.
+        </p>
+
+        <p>
+          The corrected quadratic model is Equation (5), where C is the
+          NaCl concentration entered as a percentage value (20 for 20%),
+          α<sub>g</sub> is the intercept of each plant–surface group and
+          θ̂ is the predicted estimated contact angle. Differentiating the
+          concentration term gives dθ/dC = 1.423600 − 0.109496C, and
+          setting it to zero gives C ≈ 13.00%, so the shared curve reaches
+          its predicted maximum at about 13%.
+        </p>
+
+        <p>
+          The fitted maximum near 13% is a model prediction, rather than
+          a measured optimum. The shared response is a modelling
+          assumption; its additional explanatory power is assessed
+          relative to the baseline.
+        </p>
+
+        <p>
+          The fitted increase from 0% to 13% is about 9.25°, whereas
+          the intercept difference between mulberry lower (about 97.43°)
+          and Magnolia upper (about 41.55°) is about 55.9°. Group
+          differences account for substantially more observed variation
+          than the added concentration terms.
+        </p>
+      </section>
+
+
+      <!-- ======================================================
+           6. PHYSICAL MODELS
+           ====================================================== -->
+      <section class="report-section" id="wetting-models">
+        <p class="section-kicker">06 · PHYSICAL MODELS</p>
+        <h2>6 Physical Models of Surface Wetting</h2>
+
+        <h3>6.1 Wenzel Model</h3>
+        <div class="equation-card">
+          <div class="equation">\(\cos\theta^* = r\cos\theta\)</div>
+          <span class="equation-label">Equation (6)</span>
+        </div>
+
+        <p>
+          The Wenzel model describes wetting when the liquid completely
+          fills the microscopic hollows and no air remains, as in Equation
+          (6), where θ* is the apparent angle, θ the intrinsic angle and r
+          the roughness factor, the ratio of real solid–liquid contact area
+          to projected area (r ≥ 1).
+        </p>
+        <p>
+          When r &gt; 1, the Wenzel model predicts that roughness amplifies
+          the intrinsic wetting character: hydrophilic surfaces become more
+          wettable and hydrophobic surfaces less wettable. Thus, roughness
+          does not necessarily increase the apparent contact angle.
+        </p>
+
+        <h3>6.2 Cassie–Baxter Model</h3>
+        <div class="equation-card">
+          <div class="equation">\(\cos\theta^* = f_s(\cos\theta + 1) - 1\)</div>
+          <span class="equation-label">Equation (7)</span>
+        </div>
+
+        <p>
+          The Cassie–Baxter model describes a droplet that touches only part
+          of the solid, with air retained between the structures, as in
+          Equation (7), where f<sub>s</sub> is the fraction of the
+          projected area in actual contact with the liquid.
+        </p>
+        <p>
+          A smaller f<sub>s</sub> increases the apparent angle because less
+          of the projected droplet base touches solid and more rests above
+          trapped air. Consequently, distinct wetting states can produce
+          different apparent angles even at the same salt concentration.
+        </p>
+
+        <h3>6.3 Applicability of the Two Models</h3>
+        <p>
+          The two models distinguish complete wetting of roughness from
+          partial wetting with trapped air. Real rough surfaces can exhibit
+          mixtures of these states. Static angles alone do not distinguish
+          them or estimate r or f<sub>s</sub>; dynamic contact-angle or
+          interfacial imaging measurements would be needed.
+        </p>
+      </section>
+
+
+      <!-- ======================================================
+           7. EVALUATION
+           ====================================================== -->
+      <section class="report-section" id="evaluation">
+        <p class="section-kicker">07 · EVALUATION</p>
+        <h2>7 Evaluation and Future Improvements</h2>
+
+        <h3>7.1 Measurement and Sampling</h3>
+        <p>
+          The analysis uses 45 available observations, excludes missing
+          conditions and treats angles as estimates. Independent repeats
+          and direct measurements of liquid surface tension and solid–liquid
+          interfacial properties would be necessary to test the proposed
+          mechanisms. The model uses common concentration coefficients and
+          cannot establish a universal response.
+        </p>
+
+        <h3>7.2 Future Improvements</h3>
+        <p>
+          Future measurements should balance all concentration groups,
+          increase independent replication, control droplet volume and
+          temperature, and use calibrated side-view images or a professional
+          contact-angle instrument. Measuring solution surface tension,
+          advancing and receding angles would help distinguish the chemical
+          and physical mechanisms.
+        </p>
+      </section>
+
+
+      <!-- ======================================================
+           8. CONCLUSION
+           ====================================================== -->
+      <section class="report-section conclusion-panel" id="conclusion">
+        <p class="section-kicker">08 · CONCLUSION</p>
+        <h2>8 Conclusion</h2>
+
+        <p>
+          This investigation addressed how sodium chloride concentration
+          relates to apparent leaf contact angle, comparing upper and lower
+          surfaces across the five species.
+        </p>
+
+        <p>
+          (1) The five species differ in surface wetting behaviour. Of the
+          45 estimated angles, 39 are hydrophilic, 6 are hydrophobic and
+          none exceeds 150°, so no superhydrophobic behaviour was observed.
+        </p>
+
+        <p>
+          (2) The two surfaces differ clearly, and all six hydrophobic
+          values recorded here come from lower surfaces; every upper
+          surface stays below 90°.
+        </p>
+
+        <p>
+          (3) Actual concentration responses vary across groups. The
+          quadratic has the highest adjusted R² (0.6629) among the three
+          combined models, and its common curve peaks near 13% as a fitted
+          estimate. The additional R² relative to baseline is approximately
+          3.51 percentage points.
+        </p>
+
+        <p>
+          The group-level differences account for more of the observed
+          contact-angle variation than the common concentration response.
+          Young’s equation and the two rough-surface wetting models explain
+          possible physical mechanisms; the observed association does not
+          independently establish the effect of individual interfacial
+          quantities.
+        </p>
+      </section>
+
+
+      <!-- ======================================================
+           9. REFERENCES
+           ====================================================== -->
+      <section class="report-section" id="references">
+        <p class="section-kicker">SOURCES</p>
+        <h2>9 References</h2>
+
+        <ol class="references">
+          <li>
+            Sghaier, N., Prat, M., &amp; Ben Nasrallah, S. (2006).
+            On the influence of sodium chloride concentration on
+            equilibrium contact angle. <em>Chemical Engineering Journal,
+              122</em>, 47–53.
+            <a href="https://doi.org/10.1016/j.cej.2006.02.017" target="_blank" rel="noopener">
+              https://doi.org/10.1016/j.cej.2006.02.017
+            </a>
+          </li>
+          <li>
+            Wang, X., et al. (2018). Molecular dynamics simulation of the
+            surface tension of aqueous sodium chloride: from dilute to
+            highly supersaturated solutions and molten salt.
+            <em>Atmospheric Chemistry and Physics, 18</em>, 17077–17086.
+            <a href="https://doi.org/10.5194/acp-18-17077-2018" target="_blank" rel="noopener">
+              https://doi.org/10.5194/acp-18-17077-2018
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <a class="back-link" href="index.html">← Back to homepage</a>
+
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span>CSP Group 17 · Physics &amp; Chemistry Report</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+</body>
+
+</html>
